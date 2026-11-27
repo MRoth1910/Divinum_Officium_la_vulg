@@ -400,14 +400,11 @@ Numbers=OldStyle] %% all \kern numbers are based on this and can be removed if t
 %%rubrics: black italics, smaller than body of psalms etc
 
 \NewDocumentCommand{\rubrique}{m}{%
-    {%
-        \fontsize{10}{12}%
-        \selectfont%
-        \textit{%
-        %
-        #1%
-    }%
-    }}
+  \begingroup
+    \fontsize{10}{12}\selectfont\itshape
+    #1\par
+  \endgroup
+}
     
 %% macro to print normal text inside of rubric (name of a chant or prayer, etc.)
 
